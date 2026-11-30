@@ -4122,6 +4122,12 @@ ok_error_t BinaryParser::post_process(CodeSignature& cmd) {
 
   cmd.content_ = content.subspan(rel_offset, cmd.data_size());
 
+  std::vector<uint8_t> image;
+  if (stream_->peek_data(image, 0, stream_->size())) {
+    cmd.image_ = std::move(image);
+  }
+  cmd.image_offset_ = binary_->fat_offset();
+
   if (LinkEdit::segmentof(*linkedit)) {
     static_cast<LinkEdit*>(linkedit)->code_sig_ = &cmd;
   } else {

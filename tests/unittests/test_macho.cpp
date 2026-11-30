@@ -13,7 +13,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+#include <array>
+#include <cstdint>
 #include <sstream> // IWYU pragma: keep
+#include <vector>
 
 #include <catch2/catch_test_macros.hpp>
 #include <catch2/matchers/catch_matchers_predicate.hpp>
@@ -24,6 +27,7 @@
 #include "LIEF/MachO/BuildToolVersion.hpp"
 #include "LIEF/MachO/BuildVersion.hpp"
 #include "LIEF/MachO/ChainedBindingInfo.hpp"
+#include "LIEF/MachO/CodeSignatureVerification.hpp"
 #include "LIEF/MachO/DataCodeEntry.hpp"
 #include "LIEF/MachO/DyldChainedFixups.hpp"
 #include "LIEF/MachO/DyldChainedFixupsCreator.hpp"
@@ -54,6 +58,55 @@ using namespace LIEF;
 using namespace std::string_literals;
 using Catch::Matchers::Equals;
 
+namespace {
+
+void put_be32(std::vector<uint8_t>& out, uint32_t value) {
+  out.push_back(uint8_t(value >> 24));
+  out.push_back(uint8_t(value >> 16));
+  out.push_back(uint8_t(value >> 8));
+  out.push_back(uint8_t(value));
+}
+
+std::vector<uint8_t> make_sha1_codedirectory() {
+  // One SHA-1 code slot for the single byte "A", with no special slots.
+  static constexpr std::array<uint8_t, 20> digest = {
+    0x86, 0xf7, 0xe4, 0x37, 0xfa, 0xa5, 0xa7, 0xfc, 0xe1, 0x5d,
+    0x1d, 0xdc, 0xb9, 0xea, 0xea, 0xea, 0x37, 0x76, 0x67, 0xb8,
+  };
+  std::vector<uint8_t> cd;
+  put_be32(cd, 0xfade0c02); // magic
+  put_be32(cd, 66);         // length
+  put_be32(cd, 0x20001);    // version
+  put_be32(cd, 0);          // flags
+  put_be32(cd, 46);         // hashOffset
+  put_be32(cd, 44);         // identOffset
+  put_be32(cd, 0);          // nSpecialSlots
+  put_be32(cd, 1);          // nCodeSlots
+  put_be32(cd, 1);          // codeLimit
+  cd.push_back(20);         // hashSize
+  cd.push_back(1);          // hashType: SHA-1
+  cd.push_back(0);          // platform
+  cd.push_back(0);          // pageSize: all covered bytes are one page
+  put_be32(cd, 0);          // spare2
+  cd.push_back('x');
+  cd.push_back(0);
+  cd.insert(cd.end(), digest.begin(), digest.end());
+  return cd;
+}
+
+std::vector<uint8_t> make_superblob(const std::vector<uint8_t>& cd) {
+  std::vector<uint8_t> blob;
+  put_be32(blob, 0xfade0cc0); // embedded signature
+  put_be32(blob, uint32_t(20 + cd.size()));
+  put_be32(blob, 1);
+  put_be32(blob, 0); // primary CodeDirectory
+  put_be32(blob, 20);
+  blob.insert(blob.end(), cd.begin(), cd.end());
+  return blob;
+}
+
+} // namespace
+
 std::unique_ptr<MachO::Binary> reload(MachO::Binary& bin) {
   std::ostringstream oss;
   bin.write(oss);
@@ -65,6 +118,41 @@ std::unique_ptr<MachO::Binary> reload(MachO::Binary& bin) {
 }
 
 TEST_CASE("lief.test.macho", "[lief][test][macho]") {
+  SECTION("CodeSignatureVerification") {
+    const std::vector<uint8_t> cd = make_sha1_codedirectory();
+    const std::vector<uint8_t> signature = make_superblob(cd);
+    std::vector<uint8_t> image = {'A'};
+    const uint64_t signature_offset = image.size();
+    image.insert(image.end(), signature.begin(), signature.end());
+
+    MachO::CodeSignatureVerification result =
+      MachO::CodeSignatureVerifier::verify(
+        LIEF::span<const uint8_t>(image),
+        LIEF::span<const uint8_t>(signature), signature_offset);
+
+    CHECK(result.structural_valid());
+    CHECK(result.bytes_match());
+    CHECK(result.complete());
+    CHECK_FALSE(result.trust_evaluated());
+    REQUIRE(result.directories().size() == 1);
+    CHECK(result.directories()[0].code_pages_checked() == 1);
+    CHECK(result.directories()[0].code_pages_failed() == 0);
+
+    image[0] = 'B';
+    result = MachO::CodeSignatureVerifier::verify(
+      LIEF::span<const uint8_t>(image),
+      LIEF::span<const uint8_t>(signature), signature_offset);
+    CHECK(result.structural_valid());
+    CHECK_FALSE(result.bytes_match());
+    CHECK_FALSE(result.complete());
+    REQUIRE(result.issues().size() == 1);
+    CHECK(result.issues()[0].kind() ==
+          MachO::CodeSignatureVerification::ISSUE_KIND::CODE_PAGE);
+    CHECK(result.issues()[0].slot() == 0);
+    CHECK(result.issues()[0].file_offset() == 0);
+    CHECK(result.issues()[0].file_size() == 1);
+  }
+
   SECTION("classof") {
     std::string path = test::get_macho_sample("alivcffmpeg_armv7.dylib");
     std::unique_ptr<LIEF::Binary> bin = LIEF::Parser::parse(path);

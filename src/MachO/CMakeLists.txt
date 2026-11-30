@@ -16,6 +16,7 @@ target_sources(LIB_LIEF PRIVATE
   ChainedPointerAnalysis.cpp
   CodeSignature.cpp
   CodeSignatureDir.cpp
+  CodeSignatureVerification.cpp
   DataCodeEntry.cpp
   DataInCode.cpp
   DyldBindingInfo.cpp

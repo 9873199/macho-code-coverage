@@ -18,12 +18,14 @@
 #include <cstdint>
 #include <memory>
 #include <ostream>
+#include <vector>
 
 #include "LIEF/compiler_attributes.hpp"
 #include "LIEF/span.hpp"
 #include "LIEF/visibility.h"
 
 #include "LIEF/MachO/LoadCommand.hpp"
+#include "LIEF/MachO/CodeSignatureVerification.hpp"
 
 
 namespace LIEF::MachO {
@@ -31,6 +33,7 @@ namespace LIEF::MachO {
 class BinaryParser;
 class Builder;
 class LinkEdit;
+class CodeSignatureVerifier;
 
 namespace details {
 struct linkedit_data_command;
@@ -40,6 +43,7 @@ class LIEF_API CodeSignature : public LoadCommand {
   friend class BinaryParser;
   friend class Builder;
   friend class LinkEdit;
+  friend class CodeSignatureVerifier;
 
   public:
   CodeSignature() = default;
@@ -78,6 +82,19 @@ class LIEF_API CodeSignature : public LoadCommand {
     return content_;
   }
 
+  /// Run an offline CodeDirectory coverage check against the image bytes
+  /// captured while parsing this Mach-O slice.
+  ///
+  /// This only checks file bytes against hashes stored in the CodeDirectory.
+  /// It does not evaluate code signing trust, certificates, notarization, or
+  /// developer identity.
+  CodeSignatureVerification verify() const;
+
+  /// Offset of this Mach-O slice when the input is a fat binary.
+  uint64_t image_offset() const {
+    return image_offset_;
+  }
+
   ~CodeSignature() override = default;
 
   void accept(Visitor& visitor) const override;
@@ -92,6 +109,8 @@ class LIEF_API CodeSignature : public LoadCommand {
   uint32_t data_offset_ = 0;
   uint32_t data_size_ = 0;
   span<uint8_t> content_;
+  std::vector<uint8_t> image_;
+  uint64_t image_offset_ = 0;
 };
 
 }

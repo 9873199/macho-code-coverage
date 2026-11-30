@@ -16,6 +16,7 @@
 #include <nanobind/stl/string.h>
 
 #include "LIEF/MachO/CodeSignature.hpp"
+#include "LIEF/MachO/CodeSignatureVerification.hpp"
 
 #include "MachO/pyMachO.hpp"
 #include "nanobind/extra/stl/lief_span.h"
@@ -38,6 +39,13 @@ void create<CodeSignature>(nb::module_& m) {
       .def_prop_ro("content",
                    nb::overload_cast<>(&CodeSignature::content, nb::const_),
                    "The raw signature as a bytes stream"_doc)
+
+      .def("verify", &CodeSignature::verify,
+           "Check the embedded CodeDirectory against the Mach-O slice bytes. "
+           "This only checks byte coverage and does not evaluate trust."_doc)
+
+      .def_prop_ro("image_offset", &CodeSignature::image_offset,
+                   "Offset of this Mach-O slice in a fat binary"_doc)
 
       .LIEF_DEFAULT_STR(CodeSignature);
 }

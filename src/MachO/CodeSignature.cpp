@@ -17,6 +17,7 @@
 #include <spdlog/fmt/fmt.h>
 
 #include "LIEF/MachO/CodeSignature.hpp"
+#include "LIEF/MachO/CodeSignatureVerification.hpp"
 #include "MachO/Structures.hpp"
 
 
@@ -26,6 +27,10 @@ CodeSignature::CodeSignature(const details::linkedit_data_command& cmd) :
   LoadCommand::LoadCommand{LoadCommand::TYPE(cmd.cmd), cmd.cmdsize},
   data_offset_{cmd.dataoff},
   data_size_{cmd.datasize} {}
+
+CodeSignatureVerification CodeSignature::verify() const {
+  return CodeSignatureVerifier::verify(*this);
+}
 
 void CodeSignature::accept(Visitor& visitor) const {
   visitor.visit(*this);

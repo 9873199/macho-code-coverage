@@ -8,6 +8,7 @@ target_sources(pyLIEF PRIVATE
   pyChainedPointerAnalysis.cpp
   pyCodeSignature.cpp
   pyCodeSignatureDir.cpp
+  pyCodeSignatureVerification.cpp
   pyDataCodeEntry.cpp
   pyDataInCode.cpp
   pyDyldBindingInfo.cpp

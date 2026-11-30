@@ -823,7 +823,11 @@ class LIEF_API Binary : public LIEF::Binary {
   DynamicSymbolCommand* dynamic_symbol_command() LIEF_LIFETIMEBOUND;
   const DynamicSymbolCommand* dynamic_symbol_command() const LIEF_LIFETIMEBOUND;
 
-  /// `true` if the binary is signed with `LC_CODE_SIGNATURE` command
+  /// `true` if the binary has an `LC_CODE_SIGNATURE` load command.
+  ///
+  /// This only checks for the command's presence. It does not mean the
+  /// signature is valid, trusted, or that its hashes match the file. Use
+  /// CodeSignature::verify() for an offline coverage check.
   bool has_code_signature() const {
     return code_signature() != nullptr;
   }
@@ -836,7 +840,7 @@ class LIEF_API Binary : public LIEF::Binary {
   }
   const CodeSignature* code_signature() const LIEF_LIFETIMEBOUND;
 
-  /// `true` if the binary is signed with the command `DYLIB_CODE_SIGN_DRS`
+  /// `true` if the binary has the `DYLIB_CODE_SIGN_DRS` command.
   bool has_code_signature_dir() const {
     return code_signature_dir() != nullptr;
   }

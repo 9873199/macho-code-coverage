@@ -26,6 +26,7 @@
 #include <LIEF/MachO/ChainedPointerAnalysis.hpp>
 #include <LIEF/MachO/CodeSignature.hpp>
 #include <LIEF/MachO/CodeSignatureDir.hpp>
+#include <LIEF/MachO/CodeSignatureVerification.hpp>
 #include <LIEF/MachO/DataCodeEntry.hpp>
 #include <LIEF/MachO/DataInCode.hpp>
 #include <LIEF/MachO/DyldBindingInfo.hpp>
@@ -115,6 +116,7 @@ void init_objects(nb::module_& m) {
   CREATE(FunctionVariantFixups, m);
   CREATE(LazyLoadDylibInfo, m);
   CREATE(AtomInfo, m);
+  CREATE(CodeSignatureVerification, m);
   CREATE(CodeSignature, m);
   CREATE(CodeSignatureDir, m);
   CREATE(DataInCode, m);

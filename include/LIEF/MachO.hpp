@@ -32,6 +32,7 @@
   #include "LIEF/MachO/ChainedBindingInfo.hpp"
   #include "LIEF/MachO/CodeSignature.hpp"
   #include "LIEF/MachO/CodeSignatureDir.hpp"
+  #include "LIEF/MachO/CodeSignatureVerification.hpp"
   #include "LIEF/MachO/DataCodeEntry.hpp"
   #include "LIEF/MachO/DataInCode.hpp"
   #include "LIEF/MachO/DyldBindingInfo.hpp"

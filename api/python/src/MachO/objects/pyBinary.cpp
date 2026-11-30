@@ -378,7 +378,10 @@ void create<Binary>(nb::module_& m) {
 
       .def_prop_ro(
           "has_code_signature", &Binary::has_code_signature,
-          "``True`` if the binary is signed (i.e. has a :class:`~lief.MachO.CodeSignature` command)"_doc
+          "``True`` if the binary has an :class:`~lief.MachO.CodeSignature` "
+          "load command. This does not mean the signature is valid or "
+          "trusted; use :meth:`lief.MachO.CodeSignature.verify` for an "
+          "offline coverage check."_doc
       )
 
       .def_prop_ro(
@@ -388,9 +391,8 @@ void create<Binary>(nb::module_& m) {
       )
 
       .def_prop_ro("has_code_signature_dir", &Binary::has_code_signature_dir,
-                   "``True`` if the binary is signed (i.e. has a "
-                   ":class:`~lief.MachO.CodeSignatureDir` command) "
-                   "with the command LC_DYLIB_CODE_SIGN_DRS"_doc)
+                   "``True`` if the binary has the :class:`~lief.MachO."
+                   "CodeSignatureDir` command"_doc)
 
       .def_prop_ro(
           "code_signature_dir", nb::overload_cast<>(&Binary::code_signature_dir),
