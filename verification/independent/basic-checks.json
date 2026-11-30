@@ -1,0 +1,229 @@
+{
+  "checks": [
+    {
+      "name": "hash 1 complete",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "hash 1 no trust evaluation",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "hash 2 complete",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "hash 2 no trust evaluation",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "hash 3 complete",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "hash 3 no trust evaluation",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "hash 4 complete",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "hash 4 no trust evaluation",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "version 0x20001",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "version 0x20100",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "version 0x20200",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "version 0x20300",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "version 0x20400",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "version 0x20500",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "page 0",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "mutation rejected page 0",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "slice provenance page 0",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "page 10",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "mutation rejected page 10",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "slice provenance page 10",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "page 12",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "mutation rejected page 12",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "slice provenance page 12",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "page 14",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "mutation rejected page 14",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "slice provenance page 14",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "special/alternate (True, False)",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "special/alternate (False, True)",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "special/alternate (True, True)",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unknown version",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "huge hash offset",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "wrong slot count",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "unknown hash",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "cross slice range",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "actual thin parse and verify",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "actual fat two slices",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "actual fat verify all",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    }
+  ],
+  "passed": 37,
+  "failed": 0,
+  "analyzed_programs_executed": false
+}

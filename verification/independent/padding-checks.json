@@ -1,0 +1,61 @@
+{
+  "checks": [
+    {
+      "name": "index bounds/nonoverlap pad 0",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "valid padded signature 0",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "parsed padded thin 0",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "index bounds/nonoverlap pad 4",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "valid padded signature 4",
+      "actual": false,
+      "expected": true,
+      "passed": false
+    },
+    {
+      "name": "parsed padded thin 4",
+      "actual": false,
+      "expected": true,
+      "passed": false
+    },
+    {
+      "name": "index bounds/nonoverlap pad 8",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "valid padded signature 8",
+      "actual": false,
+      "expected": true,
+      "passed": false
+    },
+    {
+      "name": "parsed padded thin 8",
+      "actual": false,
+      "expected": true,
+      "passed": false
+    }
+  ],
+  "passed": 5,
+  "failed": 4,
+  "analyzed_programs_executed": false
+}

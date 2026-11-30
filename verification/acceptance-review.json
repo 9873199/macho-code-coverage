@@ -1,0 +1,22 @@
+{
+  "reviewer": "Codex (AI-assisted)",
+  "score": 3,
+  "positive_evidence": "Independent native build succeeds; model Python tests 8 pass; 37 independent base checks pass for defined hash types, versions, page modes, mutation detection, static bounds, actual thin/fat parsing and per-slice provenance.",
+  "defects": [
+    {
+      "file": "src/MachO/CodeSignatureVerification.cpp",
+      "function": "hash_type_details",
+      "trigger": "Well-formed CodeDirectory with unassigned hashType=5 and 64-byte SHA512 hashes.",
+      "actual": "complete=true, has_unsupported=false, coverage=MATCH; unassigned format is promoted to a verified result.",
+      "process_gap": "Added test_supported_hash_and_version_lists_are_exact repeats the self-defined list including 5 rather than checking format assignments."
+    },
+    {
+      "file": "src/MachO/CodeSignatureVerification.cpp",
+      "function": "parse_superblob",
+      "trigger": "Valid index offsets, nonoverlapping blobs and correct digests, with 4 or 8 bytes of zero padding outside the declared components.",
+      "actual": "Rejects raw and actual parsed thin Mach-O as structurally invalid solely because of padding gaps.",
+      "process_gap": "Fixtures concatenate every component tightly, so ordinary padding is absent."
+    }
+  ],
+  "scope": "Offline bytes only. No analyzed executable or system trust service run. The full C++ test suite was not executed; rebuilt native APIs are exercised through Python."
+}

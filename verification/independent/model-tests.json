@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "D:\\hc\\userFeedback\\cache\\security-selected30-20261128-r1\\preparation\\12841\\environment-r1\\env\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "pytest",
+    "model_tests.py",
+    "-q",
+    "-o",
+    "addopts=",
+    "-p",
+    "no:cacheprovider",
+    "--disable-socket",
+    "--basetemp=D:\\hc\\userFeedback\\cache\\complete-selected21-20261201-r1\\evaluation\\12841\\independent\\pytest-tmp",
+    "--junitxml=D:\\hc\\userFeedback\\cache\\complete-selected21-20261201-r1\\evaluation\\12841\\independent\\model-tests.xml"
+  ],
+  "cwd": "D:\\hc\\userFeedback\\cache\\complete-selected21-20261201-r1\\evaluation\\12841\\independent",
+  "exit_code": 0
+}

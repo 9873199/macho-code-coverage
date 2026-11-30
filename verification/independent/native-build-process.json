@@ -1,0 +1,11 @@
+{
+  "pid": 37288,
+  "started": 1796073943.6364615,
+  "argv": [
+    "D:\\hc\\userFeedback\\cache\\security-selected30-20261128-r1\\preparation\\12841\\environment-r1\\env\\Scripts\\cmake.exe",
+    "--build",
+    "D:\\hc\\userFeedback\\cache\\lief-review\\12841",
+    "--parallel",
+    "2"
+  ]
+}

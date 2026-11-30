@@ -1,0 +1,682 @@
+[1/507] Building C object CMakeFiles\LIB_LIEF.dir\cmake_pch.c.obj
+[2/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\debug.c.obj
+[3/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\mps_reader.c.obj
+[4/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\mps_trace.c.obj
+[5/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\net_sockets.c.obj
+[6/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\pkcs7.c.obj
+[7/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\ssl_cache.c.obj
+[8/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\ssl_ciphersuites.c.obj
+[9/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\ssl_client.c.obj
+[10/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\ssl_cookie.c.obj
+[11/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\ssl_msg.c.obj
+[12/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\ssl_ticket.c.obj
+[13/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\ssl_tls.c.obj
+[14/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\ssl_tls12_client.c.obj
+[15/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\ssl_tls12_server.c.obj
+[16/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\ssl_tls13_client.c.obj
+[17/507] Building CXX object CMakeFiles\LIB_LIEF.dir\cmake_pch.cxx.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[18/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\ssl_tls13_generic.c.obj
+[19/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\endianness_support.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+D:\hc\userFeedback\cache\replay21\12841\src\intmem.h(38): warning C4068: unknown pragma 'clang'
+D:\hc\userFeedback\cache\replay21\12841\src\intmem.h(39): warning C4068: unknown pragma 'clang'
+D:\hc\userFeedback\cache\replay21\12841\src\intmem.h(40): warning C4068: unknown pragma 'clang'
+D:\hc\userFeedback\cache\replay21\12841\src\intmem.h(227): warning C4068: unknown pragma 'clang'
+[20/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\Object.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[21/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\Visitor.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[22/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\errors.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[23/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\hash_stream.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[24/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\internal_utils.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+D:\hc\userFeedback\cache\replay21\12841\src\internal_utils.cpp(129): warning C4996: 'ctime': This function or variable may be unsafe. Consider using ctime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[25/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\iostream.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[26/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\json_api.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[27/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\paging.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[28/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\utils.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[29/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\logging.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[30/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\visitors\hash.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[31/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\threading_alt.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[32/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\range.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[33/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\mbedtls_init.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[34/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\BinaryStream\BinaryStream.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[35/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\BinaryStream\ASN1Reader.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[36/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\BinaryStream\FileStream.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[37/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\BinaryStream\MemoryStream.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[38/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\BinaryStream\SpanStream.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[39/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\BinaryStream\DumpStream.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[40/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\Abstract\Binary.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[41/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\Abstract\Symbol.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[42/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\BinaryStream\VectorStream.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[43/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\Abstract\Section.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[44/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\Abstract\Header.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[45/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\Abstract\Relocation.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[46/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\Abstract\Parser.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[47/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\Abstract\Function.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[48/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\Abstract\hash.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[49/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\Abstract\json_api.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[50/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\platforms\android\version.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[51/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\Abstract\debug_info.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[52/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\AtomInfo.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[53/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\Binary.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[54/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\BindingInfo.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[55/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\BindingInfoIterator.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[56/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\BuildToolVersion.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[57/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\BuildVersion.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[58/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\BinaryParser.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[59/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\ChainedBindingInfo.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[60/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\ChainedBindingInfoList.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[61/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\ChainedFixup.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[62/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\ChainedPointerAnalysis.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[63/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\CodeSignature.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[64/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\CodeSignatureDir.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[65/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\Builder.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[66/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\CodeSignatureVerification.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[67/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\DataCodeEntry.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[68/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\DataInCode.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[69/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\DyldBindingInfo.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[70/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\DyldChainedFixups.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[71/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\DyldChainedFormat.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[72/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\DyldEnvironment.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[73/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\DyldExportsTrie.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[74/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\DyldChainedFixupsCreator.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[75/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\DylibCommand.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[76/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\DylinkerCommand.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[77/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\DynamicSymbolCommand.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[78/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\EncryptionInfo.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[79/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\EnumToString.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[80/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\DyldInfo.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[81/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\ExportInfo.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[82/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\FilesetCommand.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[83/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\FatBinary.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[84/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\FunctionStarts.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[85/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\FunctionVariants.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[86/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\FunctionVariantFixups.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[87/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\IndirectBindingInfo.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[88/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\Header.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[89/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\LazyLoadDylibInfo.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[90/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\LinkerOptHint.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[91/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\LinkEdit.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[92/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\MainCommand.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[93/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\LoadCommand.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[94/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\NoteCommand.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[95/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\ParserConfig.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[96/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\RPathCommand.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[97/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\Relocation.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[98/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\Parser.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[99/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\RelocationDyld.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[100/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\RelocationObject.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[101/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\RelocationFixup.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[102/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\Routine.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[103/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\Section.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[104/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\SegmentCommand.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[105/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\SegmentSplitInfo.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[106/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\SourceVersion.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[107/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\SubClient.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[108/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\SubFramework.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[109/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\Stub.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[110/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\Symbol.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[111/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\SymbolCommand.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[112/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\ThreadCommand.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[113/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\ThreadLocalVariables.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[114/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\TwoLevelHints.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[115/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\UUIDCommand.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[116/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\TrieNode.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[117/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\UnknownCommand.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[118/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\endianness_support.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[119/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\VersionMin.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[120/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\hash.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[121/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\exports_trie.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[122/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\json_api.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[123/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\utils.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[124/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\DebugDeclOpt.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[125/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\MachO\layout_check.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[126/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\DWARF\dwarf.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[127/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\PDB\pdb.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[128/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\ObjC\objc.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[129/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\dyld-shared-cache\dyldsc.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[130/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c.obj
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'finished': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'resumption': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'traffic_upd': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'exporter': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'key': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'iv': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'c_hs_traffic': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'c_ap_traffic': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'c_e_traffic': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 's_hs_traffic': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 's_ap_traffic': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 's_e_traffic': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'e_exp_master': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'res_master': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'exp_master': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'ext_binder': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'res_binder': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'derived': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'client_cv': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(43): warning C4295: 'server_cv': array is too small to include a terminating null character
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\ssl_tls13_keys.c(84): warning C4295: 'tls13_label_prefix': array is too small to include a terminating null character
+[131/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\ssl_tls13_server.c.obj
+[132/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\timing.c.obj
+[133/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\version.c.obj
+[134/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\error.c.obj
+[135/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\x509.c.obj
+[136/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\x509_create.c.obj
+[137/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\x509_crl.c.obj
+[138/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\x509_crt.c.obj
+[139/507] Building CXX object CMakeFiles\LIB_LIEF.dir\src\asm\asm.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[140/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\x509_oid.c.obj
+[141/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\x509_csr.c.obj
+[142/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\x509write.c.obj
+[143/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\x509write_crt.c.obj
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\x509write_crt.c(116): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\library\x509write_crt.c(117): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[144/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\library\x509write_csr.c.obj
+[145/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\core\psa_crypto_client.c.obj
+[146/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\core\psa_crypto_random.c.obj
+[147/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\core\psa_crypto.c.obj
+[148/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\core\psa_crypto_slot_management.c.obj
+[149/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\core\psa_crypto_storage.c.obj
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\core\psa_crypto_storage.c(233): warning C4200: nonstandard extension used: zero-sized array in struct/union
+[150/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\core\psa_util.c.obj
+[151/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\core\tf_psa_crypto_config.c.obj
+[152/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\core\tf_psa_crypto_version.c.obj
+[153/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\core\psa_its_file.c.obj
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\core\psa_its_file.c(84): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\core\psa_its_file.c(90): warning C4996: 'setbuf': This function or variable may be unsafe. Consider using setvbuf instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\core\psa_its_file.c(195): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\core\psa_its_file.c(202): warning C4996: 'setbuf': This function or variable may be unsafe. Consider using setvbuf instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\core\psa_its_file.c(243): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[154/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\core\psa_crypto_driver_wrappers_no_static.c.obj
+[155/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\aesce.c.obj
+[156/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\aesni.c.obj
+[157/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\aes.c.obj
+[158/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\aria.c.obj
+[159/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\bignum_core.c.obj
+[160/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\bignum_mod.c.obj
+[161/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\bignum_mod_raw.c.obj
+[162/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\block_cipher.c.obj
+[163/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\bignum.c.obj
+[164/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\camellia.c.obj
+[165/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\ccm.c.obj
+[166/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\chacha20_neon.c.obj
+[167/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\chacha20.c.obj
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\chacha20.c(166): warning C4295: 'EXPAND_32_BYTE_K': array is too small to include a terminating null character
+[168/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\chachapoly.c.obj
+[169/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\cipher_wrap.c.obj
+[170/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\cipher.c.obj
+[171/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\cmac.c.obj
+[172/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\ctr_drbg.c.obj
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\ctr_drbg.c(728): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\ctr_drbg.c(733): warning C4996: 'setbuf': This function or variable may be unsafe. Consider using setvbuf instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\ctr_drbg.c(763): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\ctr_drbg.c(768): warning C4996: 'setbuf': This function or variable may be unsafe. Consider using setvbuf instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[173/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\ecdsa.c.obj
+[174/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\ecjpake.c.obj
+[175/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\ecp.c.obj
+[176/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\ecp_curves.c.obj
+[177/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\entropy.c.obj
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\entropy.c(414): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\entropy.c(420): warning C4996: 'setbuf': This function or variable may be unsafe. Consider using setvbuf instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\entropy.c(446): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\entropy.c(451): warning C4996: 'setbuf': This function or variable may be unsafe. Consider using setvbuf instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[178/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\entropy_poll.c.obj
+[179/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\gcm.c.obj
+[180/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\hmac_drbg.c.obj
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\hmac_drbg.c(438): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\hmac_drbg.c(443): warning C4996: 'setbuf': This function or variable may be unsafe. Consider using setvbuf instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\hmac_drbg.c(471): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\hmac_drbg.c(476): warning C4996: 'setbuf': This function or variable may be unsafe. Consider using setvbuf instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[181/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\poly1305.c.obj
+[182/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\psa_crypto_aead.c.obj
+[183/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\md5.c.obj
+[184/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\psa_crypto_cipher.c.obj
+[185/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\psa_crypto_ecp.c.obj
+[186/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\psa_crypto_ffdh.c.obj
+[187/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\psa_crypto_hash.c.obj
+[188/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\psa_crypto_mac.c.obj
+[189/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\psa_crypto_pake.c.obj
+[190/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\psa_crypto_xof.c.obj
+[191/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\psa_crypto_rsa.c.obj
+[192/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\psa_util_internal.c.obj
+[193/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\rsa.c.obj
+[194/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\rsa_alt_helpers.c.obj
+[195/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\sha1.c.obj
+[196/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\ripemd160.c.obj
+[197/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\sha3.c.obj
+[198/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\sha256.c.obj
+[199/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\everest\library\Hacl_Curve25519_joined.c.obj
+[200/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\everest\library\x25519.c.obj
+[201/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\builtin\src\sha512.c.obj
+[202/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\p256-m\p256-m\p256-m.c.obj
+[203/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\pqcp\src\psa_crypto_mldsa.c.obj
+[204/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\p256-m\p256-m_driver_entrypoints.c.obj
+[205/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\drivers\pqcp\src\wrap_mldsa_native.c.obj
+[206/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\extras\lmots.c.obj
+[207/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\extras\lms.c.obj
+[208/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\extras\nist_kw.c.obj
+[209/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\extras\md.c.obj
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\extras\md.c(1002): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\extras\md.c(1007): warning C4996: 'setbuf': This function or variable may be unsafe. Consider using setvbuf instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[210/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\extras\pk_ecc.c.obj
+[211/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\extras\pk.c.obj
+[212/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\extras\pk_rsa.c.obj
+[213/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\extras\pk_wrap.c.obj
+[214/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\extras\pkparse.c.obj
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\extras\pkparse.c(1263): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\hc\userFeedback\cache\lief-review\12841\_deps\lief_mbedtls-src\tf-psa-crypto\extras\pkparse.c(1268): warning C4996: 'setbuf': This function or variable may be unsafe. Consider using setvbuf instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[215/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\extras\pkwrite.c.obj
+[216/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\platform\memory_buffer_alloc.c.obj
+[217/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\platform\platform.c.obj
+[218/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\platform\threading.c.obj
+[219/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\utilities\asn1parse.c.obj
+[220/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\utilities\asn1write.c.obj
+[221/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\platform\platform_util.c.obj
+[222/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\utilities\base64.c.obj
+[223/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\utilities\constant_time.c.obj
+[224/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\utilities\oid.c.obj
+[225/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\utilities\pem.c.obj
+[226/507] Building C object CMakeFiles\LIB_LIEF.dir\_deps\lief_mbedtls-src\tf-psa-crypto\utilities\pkcs5.c.obj
+[227/507] Building CXX object src\runtime\CMakeFiles\LIB_LIEF_RUNTIME.dir\windows\common.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[228/507] Building CXX object src\runtime\CMakeFiles\LIB_LIEF_RUNTIME.dir\osx\common.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[229/507] Building CXX object src\runtime\CMakeFiles\LIB_LIEF_RUNTIME.dir\disassembler\no_assembler.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[230/507] Building CXX object src\runtime\CMakeFiles\LIB_LIEF_RUNTIME.dir\disassembler\no_disassembler.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[231/507] Building CXX object src\runtime\CMakeFiles\LIB_LIEF_RUNTIME.dir\linux\no_runtime.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[232/507] Building CXX object src\runtime\CMakeFiles\LIB_LIEF_RUNTIME.dir\linux_android_shared\no_runtime.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[233/507] Building CXX object src\runtime\CMakeFiles\LIB_LIEF_RUNTIME.dir\windows\no_runtime.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[234/507] Building CXX object src\runtime\CMakeFiles\LIB_LIEF_RUNTIME.dir\no_runtime.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[235/507] Building CXX object src\runtime\CMakeFiles\LIB_LIEF_RUNTIME.dir\android\no_runtime.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[236/507] Building CXX object src\runtime\CMakeFiles\LIB_LIEF_RUNTIME.dir\osx\no_runtime.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[237/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\cmake_pch.cxx.obj
+[238/507] Building CXX object api\python\CMakeFiles\nanobind-static.dir\__\__\_deps\nanobind-src\src\nb_internals.cpp.obj
+[239/507] Building CXX object api\python\CMakeFiles\nanobind-static.dir\__\__\_deps\nanobind-src\src\nb_func.cpp.obj
+[240/507] Building CXX object api\python\CMakeFiles\nanobind-static.dir\__\__\_deps\nanobind-src\src\nb_type.cpp.obj
+[241/507] Building CXX object src\runtime\CMakeFiles\LIB_LIEF_RUNTIME.dir\MemoryLayout.cpp.obj
+cl : Command line warning D9025 : overriding '/EHc' with '/EHc-'
+[242/507] Building CXX object api\python\CMakeFiles\nanobind-static.dir\__\__\_deps\nanobind-src\src\nb_enum.cpp.obj
+[243/507] Building CXX object api\python\CMakeFiles\nanobind-static.dir\__\__\_deps\nanobind-src\src\nb_ndarray.cpp.obj
+[244/507] Building CXX object api\python\CMakeFiles\nanobind-static.dir\__\__\_deps\nanobind-src\src\nb_static_property.cpp.obj
+[245/507] Building CXX object api\python\CMakeFiles\nanobind-static.dir\__\__\_deps\nanobind-src\src\nb_datetime.cpp.obj
+[246/507] Building CXX object api\python\CMakeFiles\nanobind-static.dir\__\__\_deps\nanobind-src\src\common.cpp.obj
+[247/507] Building CXX object api\python\CMakeFiles\nanobind-static.dir\__\__\_deps\nanobind-src\src\error.cpp.obj
+[248/507] Building CXX object api\python\CMakeFiles\nanobind-static.dir\__\__\_deps\nanobind-src\src\trampoline.cpp.obj
+[249/507] Linking CXX static library LIEF.lib
+[250/507] Building CXX object api\python\CMakeFiles\nanobind-static.dir\__\__\_deps\nanobind-src\src\implicit.cpp.obj
+[251/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\pySafeString.cpp.obj
+[252/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\pyErr.cpp.obj
+[253/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\pyIOStream.cpp.obj
+[254/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\pyutils.cpp.obj
+[255/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\pyParser.cpp.obj
+[256/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\pyWriteStream.cpp.obj
+[257/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\pyDebugDeclOpt.cpp.obj
+[258/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\typing\InputParser.cpp.obj
+[259/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\typing\StrOrPath.cpp.obj
+[260/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\Abstract\init.cpp.obj
+[261/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\pyLIEF.cpp.obj
+[262/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\Abstract\pySymbol.cpp.obj
+[263/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\Abstract\pyRelocation.cpp.obj
+[264/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\Abstract\pyHeader.cpp.obj
+[265/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\Abstract\pyFunction.cpp.obj
+[266/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\Abstract\pySection.cpp.obj
+[267/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\Abstract\pyDebugInfo.cpp.obj
+[268/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\platforms\pyPlatform.cpp.obj
+[269/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\platforms\android\pyAndroid.cpp.obj
+[270/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\init.cpp.obj
+[271/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\pyCompilationUnit.cpp.obj
+[272/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\Abstract\pyBinary.cpp.obj
+[273/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\pyDebugInfo.cpp.obj
+[274/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\pyEditor.cpp.obj
+[275/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\pyFunction.cpp.obj
+[276/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\pyLocation.cpp.obj
+[277/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\pyScope.cpp.obj
+[278/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\pyParameter.cpp.obj
+[279/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\pyType.cpp.obj
+[280/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\pyVariable.cpp.obj
+[281/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\pyLexicalBlock.cpp.obj
+[282/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyPointer.cpp.obj
+[283/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyConst.cpp.obj
+[284/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyClassLike.cpp.obj
+[285/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyBase.cpp.obj
+[286/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyTypedef.cpp.obj
+[287/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyArray.cpp.obj
+[288/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyAtomic.cpp.obj
+[289/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyCoarray.cpp.obj
+[290/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyDynamic.cpp.obj
+[291/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyFile.cpp.obj
+[292/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyEnum.cpp.obj
+[293/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyInterface.cpp.obj
+[294/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyImmutable.cpp.obj
+[295/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyPointerToMember.cpp.obj
+[296/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyRValueRef.cpp.obj
+[297/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyReference.cpp.obj
+[298/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyRestrict.cpp.obj
+[299/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pySetTy.cpp.obj
+[300/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyShared.cpp.obj
+[301/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyStringTy.cpp.obj
+[302/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pySubroutine.cpp.obj
+[303/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyTemplateAlias.cpp.obj
+[304/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyThrown.cpp.obj
+[305/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\types\pyVolatile.cpp.obj
+[306/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\editor\pyVariable.cpp.obj
+[307/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\editor\pyFunction.cpp.obj
+[308/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\editor\pyCompilationUnit.cpp.obj
+[309/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\editor\pyType.cpp.obj
+[310/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\editor\pyPointerType.cpp.obj
+[311/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\editor\pyBaseType.cpp.obj
+[312/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\editor\pyEnumType.cpp.obj
+[313/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\editor\pyArrayType.cpp.obj
+[314/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\editor\pyTypeDef.cpp.obj
+[315/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\editor\pyFunctionType.cpp.obj
+[316/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DWARF\editor\pyStructType.cpp.obj
+[317/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\init.cpp.obj
+[318/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\pyCompilationUnit.cpp.obj
+[319/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\pyBuildMetadata.cpp.obj
+[320/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\pyFunction.cpp.obj
+[321/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\pyDebugInfo.cpp.obj
+[322/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\pyPublicSymbol.cpp.obj
+[323/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\pyType.cpp.obj
+[324/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\pyUtils.cpp.obj
+[325/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\types\pySimple.cpp.obj
+[326/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\types\pyAttribute.cpp.obj
+[327/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\types\pyMethod.cpp.obj
+[328/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\types\pyArray.cpp.obj
+[329/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\types\pyBitField.cpp.obj
+[330/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\types\pyClassLike.cpp.obj
+[331/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\types\pyEnum.cpp.obj
+[332/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\types\pyModifier.cpp.obj
+[333/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\types\pyFunction.cpp.obj
+[334/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\types\pyUnion.cpp.obj
+[335/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\PDB\types\pyPointer.cpp.obj
+[336/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\ObjC\init.cpp.obj
+[337/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\ObjC\objects\pyMetadata.cpp.obj
+[338/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\ObjC\objects\pyClass.cpp.obj
+[339/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\ObjC\objects\pyMethod.cpp.obj
+[340/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\ObjC\objects\pyCategory.cpp.obj
+[341/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\ObjC\objects\pyIVar.cpp.obj
+[342/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\ObjC\objects\pyProperty.cpp.obj
+[343/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\ObjC\objects\pyDeclOpt.cpp.obj
+[344/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\ObjC\objects\pyProtocol.cpp.obj
+[345/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DyldSharedCache\init.cpp.obj
+[346/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DyldSharedCache\pyDylib.cpp.obj
+[347/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DyldSharedCache\pyMappingInfo.cpp.obj
+[348/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DyldSharedCache\pySubCache.cpp.obj
+[349/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DyldSharedCache\pyDyldSharedCache.cpp.obj
+[350/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\init.cpp.obj
+[351/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\DyldSharedCache\pyUtils.cpp.obj
+[352/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\pyEngine.cpp.obj
+[353/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\pyAssemblerConfig.cpp.obj
+[354/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\aarch64\init.cpp.obj
+[355/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\aarch64\pyInstruction.cpp.obj
+[356/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\pyInstruction.cpp.obj
+[357/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\aarch64\pyOperand.cpp.obj
+[358/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\aarch64\pyRegister.cpp.obj
+[359/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\aarch64\operands\pyImmediate.cpp.obj
+[360/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\aarch64\operands\pyRegister.cpp.obj
+[361/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\aarch64\operands\pyMemory.cpp.obj
+[362/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\aarch64\operands\pyPCRelative.cpp.obj
+[363/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\x86\init.cpp.obj
+[364/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\x86\pyInstruction.cpp.obj
+[365/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\aarch64\pyOpcode.cpp.obj
+[366/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\x86\pyRegister.cpp.obj
+[367/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\x86\pyOperand.cpp.obj
+[368/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\x86\operands\pyImmediate.cpp.obj
+[369/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\x86\operands\pyRegister.cpp.obj
+[370/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\x86\operands\pyMemory.cpp.obj
+[371/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\x86\operands\pyPCRelative.cpp.obj
+[372/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\mips\init.cpp.obj
+[373/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\mips\pyInstruction.cpp.obj
+[374/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\mips\pyOpcode.cpp.obj
+[375/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\mips\pyOperand.cpp.obj
+[376/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\mips\pyRegister.cpp.obj
+[377/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\mips\operands\pyImmediate.cpp.obj
+[378/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\mips\operands\pyRegister.cpp.obj
+[379/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\mips\operands\pyMemory.cpp.obj
+[380/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\mips\operands\pyPCRelative.cpp.obj
+[381/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\arm\init.cpp.obj
+[382/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\arm\pyInstruction.cpp.obj
+[383/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\arm\pyOpcode.cpp.obj
+[384/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\arm\pyRegister.cpp.obj
+[385/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\powerpc\init.cpp.obj
+[386/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\powerpc\pyInstruction.cpp.obj
+[387/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\powerpc\pyOpcode.cpp.obj
+[388/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\powerpc\pyOperand.cpp.obj
+[389/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\powerpc\pyRegister.cpp.obj
+[390/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\powerpc\operands\pyImmediate.cpp.obj
+[391/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\powerpc\operands\pyRegister.cpp.obj
+[392/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\powerpc\operands\pyMemory.cpp.obj
+[393/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\powerpc\operands\pyPCRelative.cpp.obj
+[394/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\riscv\init.cpp.obj
+[395/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\riscv\pyInstruction.cpp.obj
+[396/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\riscv\pyOpcode.cpp.obj
+[397/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\riscv\pyOperand.cpp.obj
+[398/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\riscv\pyRegister.cpp.obj
+[399/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\riscv\operands\pyImmediate.cpp.obj
+[400/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\riscv\operands\pyRegister.cpp.obj
+[401/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\riscv\operands\pyMemory.cpp.obj
+[402/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\riscv\operands\pyPCRelative.cpp.obj
+[403/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\ebpf\init.cpp.obj
+[404/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\ebpf\pyInstruction.cpp.obj
+[405/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\ebpf\pyOpcode.cpp.obj
+[406/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\ebpf\pyOperand.cpp.obj
+[407/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\ebpf\pyRegister.cpp.obj
+[408/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\ebpf\operands\pyImmediate.cpp.obj
+[409/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\ebpf\operands\pyRegister.cpp.obj
+[410/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\ebpf\operands\pyMemory.cpp.obj
+[411/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\ebpf\operands\pyPCRelative.cpp.obj
+[412/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\BinaryStream\init.cpp.obj
+[413/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\BinaryStream\pyBinaryStream.cpp.obj
+[414/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\BinaryStream\pyVectorStream.cpp.obj
+[415/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\BinaryStream\pySpanStream.cpp.obj
+[416/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\BinaryStream\pyFileStream.cpp.obj
+[417/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\init.cpp.obj
+[418/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\pyProcess.cpp.obj
+[419/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\pyModule.cpp.obj
+[420/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\pyHost.cpp.obj
+[421/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\pyMemory.cpp.obj
+[422/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\pyMemoryLayout.cpp.obj
+[423/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\pyDisassembler.cpp.obj
+[424/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\pyAssembler.cpp.obj
+[425/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\linux\init.cpp.obj
+[426/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\linux\pyModule.cpp.obj
+[427/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\linux\pyHost.cpp.obj
+[428/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\linux\pyProcess.cpp.obj
+[429/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\windows\init.cpp.obj
+[430/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\windows\pyModule.cpp.obj
+[431/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\windows\pyHost.cpp.obj
+[432/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\windows\pyInjector.cpp.obj
+[433/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\windows\pyProcess.cpp.obj
+[434/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\windows\pyPEB.cpp.obj
+[435/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\windows\pyLdrDataTableEntry.cpp.obj
+[436/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\android\init.cpp.obj
+[437/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\android\pyModule.cpp.obj
+[438/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\android\pyHost.cpp.obj
+[439/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\android\pyProcess.cpp.obj
+[440/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\android\pyProperty.cpp.obj
+[441/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\osx\init.cpp.obj
+[442/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\osx\pyModule.cpp.obj
+[443/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\osx\pyHost.cpp.obj
+[444/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\runtime\objects\osx\pyProcess.cpp.obj
+[445/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\init.cpp.obj
+[446/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\enums.cpp.obj
+[447/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\pyUtils.cpp.obj
+[448/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyAtomInfo.cpp.obj
+[449/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyBinary.cpp.obj
+[450/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyBindingInfo.cpp.obj
+[451/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyBuildVersion.cpp.obj
+[452/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyBuilder.cpp.obj
+[453/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyChainedBindingInfo.cpp.obj
+[454/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyChainedPointerAnalysis.cpp.obj
+[455/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyCodeSignature.cpp.obj
+[456/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyCodeSignatureDir.cpp.obj
+[457/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyCodeSignatureVerification.cpp.obj
+[458/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyDataCodeEntry.cpp.obj
+[459/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyDataInCode.cpp.obj
+[460/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyDyldBindingInfo.cpp.obj
+[461/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyDyldChainedFixups.cpp.obj
+[462/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyDyldEnvironment.cpp.obj
+[463/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyDyldExportsTrie.cpp.obj
+[464/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyDyldInfo.cpp.obj
+[465/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyDylibCommand.cpp.obj
+[466/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyDylinker.cpp.obj
+[467/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyDynamicSymbolCommand.cpp.obj
+[468/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyEncryptionInfo.cpp.obj
+[469/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyExportInfo.cpp.obj
+[470/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyFatBinary.cpp.obj
+[471/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyFilesetCommand.cpp.obj
+[472/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyFunctionStarts.cpp.obj
+[473/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyFunctionVariants.cpp.obj
+[474/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyFunctionVariantFixups.cpp.obj
+[475/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyHeader.cpp.obj
+[476/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyIndirectBindingInfo.cpp.obj
+[477/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyLazyLoadDylibInfo.cpp.obj
+[478/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyLinkerOptHint.cpp.obj
+[479/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyLoadCommand.cpp.obj
+[480/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyMainCommand.cpp.obj
+[481/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyNoteCommand.cpp.obj
+[482/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyParser.cpp.obj
+[483/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyParserConfig.cpp.obj
+[484/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyRPathCommand.cpp.obj
+[485/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\asm\x86\pyOpcode.cpp.obj
+[486/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyRelocationDyld.cpp.obj
+[487/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyRelocationFixup.cpp.obj
+[488/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyRelocation.cpp.obj
+[489/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyRelocationObject.cpp.obj
+[490/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyRoutine.cpp.obj
+[491/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pySection.cpp.obj
+[492/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pySegmentCommand.cpp.obj
+[493/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pySegmentSplitInfo.cpp.obj
+[494/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pySourceVersion.cpp.obj
+[495/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pySubClient.cpp.obj
+[496/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyStub.cpp.obj
+[497/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pySubFramework.cpp.obj
+[498/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pySymbolCommand.cpp.obj
+[499/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pySymbol.cpp.obj
+[500/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyThreadCommand.cpp.obj
+[501/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyTwoLevelHints.cpp.obj
+[502/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyThreadLocalVariables.cpp.obj
+[503/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyUnknownCommand.cpp.obj
+[504/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyUUID.cpp.obj
+[505/507] Linking CXX static library api\python\nanobind-static.lib
+[506/507] Building CXX object api\python\CMakeFiles\pyLIEF.dir\src\MachO\objects\pyVersionMin.cpp.obj
+[507/507] Linking CXX shared module api\python\_lief.pyd
