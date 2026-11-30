@@ -1,0 +1,45 @@
+-- The C compiler identification is MSVC 19.44.35230.0
+-- The CXX compiler identification is MSVC 19.44.35230.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: D:/hc/userFeedback/cache/toolchains/msvc/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: D:/hc/userFeedback/cache/toolchains/msvc/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Git: D:/Program Files/Git/cmd/git.exe (found version "2.53.0.windows.1")
+-- LIEF 2.0.0
+-- Caching: ON
+-- Disable JSON support
+-- Enable Frozen (C++14 support)
+-- LIEF_EXTRA_FLAGS:                  
+-- CMAKE_CXX_FLAGS_RELEASE:           /O2 /Ob2 /DNDEBUG
+-- CMAKE_CXX_FLAGS_RELWITHDEBINFO:    /Zi /O2 /Ob1 /DNDEBUG
+-- CMAKE_CXX_FLAGS_DEBUG:             /Zi /Ob0 /Od /RTC1
+-- CMAKE_CXX_FLAGS:                   /DWIN32 /D_WINDOWS /EHsc
+-- CMAKE_CXX_LINK_EXECUTABLE:         <CMAKE_COMMAND> -E vs_link_exe --msvc-ver=1944 --intdir=<OBJECT_DIR> --rc=<CMAKE_RC_COMPILER> --mt=<CMAKE_MT> --manifests <MANIFESTS> -- <CMAKE_LINKER> /nologo <OBJECTS>  /out:<TARGET> /implib:<TARGET_IMPLIB> /pdb:<TARGET_PDB> /version:<TARGET_VERSION_MAJOR>.<TARGET_VERSION_MINOR> <LINK_FLAGS> <LINK_LIBRARIES> 
+-- CMAKE_CXX_LINK_FLAGS:              
+-- CMAKE_EXE_LINKER_FLAGS:            /machine:x64
+-- CMAKE_EXE_LINKER_FLAGS_RELEASE:    /INCREMENTAL:NO
+-- CMAKE_SHARED_LINKER_FLAGS:         /machine:x64
+-- CMAKE_SHARED_LINKER_FLAGS_RELEASE: /INCREMENTAL:NO
+-- CMAKE_CXX_LINK_LIBRARY_FILE_FLAG:  
+-- CMAKE_LINK_LIBRARY_FILE_FLAG:      
+-- CMAKE_LINK_INTERFACE_LIBRARIES:    
+-- CMAKE_CXX_IMPLICIT_LINK_LIBRARIES: 
+-- CMAKE_SYSTEM_PROCESSOR:            AMD64
+-- CMAKE_MSVC_RUNTIME_LIBRARY:        
+-- Configuration Types: 
+-- Build Types:         Release
+-- Found Python: D:\hc\userFeedback\cache\security-selected30-20261128-r1\preparation\12841\environment-r1\env\Scripts\python.exe (found suitable version "3.14.3", minimum required is "3.10") found components: Interpreter Development.Module Development.SABIModule
+-- Found Python: D:\hc\userFeedback\cache\security-selected30-20261128-r1\preparation\12841\environment-r1\env\Scripts\python.exe (found version "3.14.3") found components: Interpreter Development.Module
+-- Python version:     3.14.3
+-- Python lib:         C:/Users/Administrator/AppData/Local/Programs/Python/Python314/libs/python314.lib
+-- Python include:     C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Include
+-- Python interpreter: D:\hc\userFeedback\cache\security-selected30-20261128-r1\preparation\12841\environment-r1\env\Scripts\python.exe
+-- Configuring done (18.7s)
+-- Generating done (0.4s)
+-- Build files have been written to: D:/hc/userFeedback/cache/lief-review/12841

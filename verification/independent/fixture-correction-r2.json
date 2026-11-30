@@ -1,0 +1,6 @@
+{
+  "old_sha256": "5607301f1d493c3d476d51ddd0f7bea61510ef6e1f12a8a093ba2b814f1873e8",
+  "new_sha256": "2b8daacdb38b80219d69f53d85097258f0a6b9f0237f144465c8ced5382a947f",
+  "reason": "Initial tiny Mach-O placed signature payload in __TEXT, causing parser placement warnings. New reviewer-only fixture declares separate __TEXT and __LINKEDIT segments, with LC_CODE_SIGNATURE inside the latter. Preserve original tests/video, rerun independent checks and record a new continuous video. No model source change or model penalty.",
+  "source_unchanged": true
+}

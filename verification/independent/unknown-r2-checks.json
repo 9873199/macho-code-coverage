@@ -1,0 +1,19 @@
+{
+  "checks": [
+    {
+      "name": "unassigned hash type 5 is unsupported",
+      "actual": false,
+      "expected": true,
+      "passed": false
+    },
+    {
+      "name": "unassigned hash type 5 never complete",
+      "actual": true,
+      "expected": false,
+      "passed": false
+    }
+  ],
+  "passed": 0,
+  "failed": 2,
+  "analyzed_programs_executed": false
+}

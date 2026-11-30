@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "D:\\hc\\userFeedback\\cache\\security-selected30-20261128-r1\\preparation\\12841\\environment-r1\\env\\Scripts\\cmake.exe",
+    "--build",
+    "D:\\hc\\userFeedback\\cache\\lief-review\\12841",
+    "--parallel",
+    "2"
+  ],
+  "cwd": "D:\\hc\\userFeedback\\cache\\replay21\\12841",
+  "exit_code": 0
+}

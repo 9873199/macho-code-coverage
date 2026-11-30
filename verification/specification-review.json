@@ -1,0 +1,30 @@
+{
+  "references": [
+    {
+      "source_url": "https://raw.githubusercontent.com/apple-oss-distributions/xnu/main/osfmk/kern/cs_blobs.h",
+      "sha256": "71179676100bab2b321abd888237d4a6eda0088489f9930a77559c517d8c7c80",
+      "retrieved_date_beijing": "2026-12-01"
+    },
+    {
+      "source_url": "https://raw.githubusercontent.com/apple-oss-distributions/xnu/main/bsd/kern/ubc_subr.c",
+      "sha256": "9d41ba7af20213ab9ffb48ffe090f40d0012c681a0701fe0bb6e87eb7013549d",
+      "retrieved_date_beijing": "2026-12-01"
+    },
+    {
+      "source_url": "https://raw.githubusercontent.com/apple-oss-distributions/Security/main/OSX/libsecurity_codesigning/lib/codedirectory.h",
+      "sha256": "dfc86acb9a1aaacdaf0f37aae0902df854c6cb384831caf8ca230eaa89189804",
+      "retrieved_date_beijing": "2026-12-01"
+    },
+    {
+      "source_url": "https://raw.githubusercontent.com/apple-oss-distributions/Security/main/OSX/libsecurity_codesigning/lib/codedirectory.cpp",
+      "sha256": "9a4b47e6cee40983d71e3214286415ed7b83b22b403d5a7e89fad50d776646af",
+      "retrieved_date_beijing": "2026-12-01"
+    }
+  ],
+  "findings": [
+    "Apple CS_HASHTYPE and hashFor define SHA1=1, SHA256=2, SHA256Truncated=3, SHA384=4. No assignment of type 5 to SHA512.",
+    "The indexed SuperBlob layout validates offsets and blob lengths without requiring adjacent blobs. Zero padding is outside declared components, nonoverlapping and does not change their digests.",
+    "codeLimit64 precedence was reviewed and matches Apple signingLimit(); not a product defect."
+  ],
+  "scope": "Document/source review only; no platform signature service called."
+}

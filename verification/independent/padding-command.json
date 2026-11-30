@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "D:\\hc\\userFeedback\\cache\\security-selected30-20261128-r1\\preparation\\12841\\environment-r1\\env\\Scripts\\python.exe",
+    "-B",
+    "D:\\hc\\userFeedback\\cache\\complete-selected21-20261201-r1\\evaluation\\12841\\independent\\coverage_contract.py",
+    "padding",
+    "D:\\hc\\userFeedback\\cache\\complete-selected21-20261201-r1\\evaluation\\12841\\independent\\padding-checks.json"
+  ],
+  "exit_code": 1,
+  "time": 1796075041.8340983
+}
